@@ -43,11 +43,10 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Kamaynikasyon](https://github.com/Cray11/Kamaynikasyon-Filipino-Sign-Language-Learning-Application) | An Android app for learning Filipino Sign Language. | Kotlin |
-| [TCG Store](https://github.com/Cray11/tcg-store) | A full-stack storefront for trading cards. | Django · React |
+| [Kamaynikasyon](https://github.com/Craysenpi/Kamaynikasyon-Filipino-Sign-Language-Learning-Application) | An Android app for learning Filipino Sign Language. | Kotlin |
+| [TCG Store](https://github.com/Craysenpi/tcg-store) | A full-stack storefront for trading cards. | Django · React |
+| [Upturn App](https://github.com/Craysenpi/upturn-app) | A Laravel and Filament platform with a content management system. | Laravel · Filament |
 | [Personal Portfolio](https://craige-portfolio.vercel.app/) | My portfolio website and project showcase. | Web |
-
-Kamaynikasyon and TCG Store are hosted on Cray11.
 
 ## 🌊 Trainer Card & GitHub Stats
 
