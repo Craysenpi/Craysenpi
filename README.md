@@ -10,6 +10,16 @@
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/craig.lamsen.9/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-F2C94C?style=for-the-badge&logo=github&logoColor=242424)](https://craige-portfolio.vercel.app/)
 
+## 📖 Project Pokédex
+
+| Project | My work | Stack |
+| --- | --- | --- |
+| [Kamaynikasyon](https://github.com/Craysenpi/Kamaynikasyon-Filipino-Sign-Language-Learning-Application) | Capstone team project for learning Filipino Sign Language, with interactive lessons and real-time sign recognition. | Kotlin · Firebase · MediaPipe |
+| [BadyetLens](https://github.com/Craysenpi/badyetlens) | Built an Android app to track spending across cash, bank, and savings accounts and budget for grocery trips. | Kotlin · Android |
+| [DracNest TCG](https://github.com/Craysenpi/tcg-store) | Built a trading-card storefront with a product catalog, cart, user accounts, and demo checkout. | Django · React |
+| [Lamsen Pomodoro App](https://github.com/Craysenpi/lamsen-pomodoro-app) | Built a Windows focus timer with task scheduling and optional app blocking. | C# · WPF |
+| [Upturn App](https://github.com/Craysenpi/upturn-app) | Took the company website from design to deployment during my internship, including a CMS and recruitment workflows. | Laravel · Filament |
+
 ## 🎒 Trainer Bag · Tech Stack
 
 ![C#, Kotlin, Python, TypeScript, JavaScript, .NET, Django, React, HTML, CSS, Git, Visual Studio, and Android Studio](https://skillicons.dev/icons?i=cs,kotlin,py,ts,js,dotnet,django,react,html,css,git,visualstudio,androidstudio&perline=7)
@@ -49,15 +59,6 @@
 | Certified Lean Six Sigma White Belt (CLSSWB) | Innovation Philippines Training and Consultancy (INNOVPH) | Issued Sep 13, 2026 · ID `INNOVPH-CLSSWB-2026-000357-202609130002` |
 
 [Credentials on my portfolio](https://craige-portfolio.vercel.app/#certifications)
-
-## 📖 Project Pokédex
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Kamaynikasyon](https://github.com/Craysenpi/Kamaynikasyon-Filipino-Sign-Language-Learning-Application) | An Android app for learning Filipino Sign Language. | Kotlin |
-| [TCG Store](https://github.com/Craysenpi/tcg-store) | A full-stack storefront for trading cards. | Django · React |
-| [Upturn App](https://github.com/Craysenpi/upturn-app) | A Laravel and Filament platform with a content management system. | Laravel · Filament |
-| [Personal Portfolio](https://craige-portfolio.vercel.app/) | My portfolio website and project showcase. | Web |
 
 ## 🌊 Trainer Card & GitHub Stats
 
