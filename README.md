@@ -21,6 +21,24 @@
 | Web | Python · Django · React · TypeScript · JavaScript · HTML · CSS |
 | Tools | Git · Visual Studio |
 
+## 🏅 Credential Badges
+
+![IT Support](https://img.shields.io/badge/IT_Support-TESDA-136F9B?style=for-the-badge)
+[![Google AI](https://img.shields.io/badge/Google_AI-Professional_Certificate-146CB4?style=for-the-badge&logo=google&logoColor=white)](https://www.coursera.org/account/accomplishments/professional-cert/ARZHZIMJQ2K0)
+![AI Training](https://img.shields.io/badge/AI_Training-Anthropic-267C80?style=for-the-badge)
+![CLSSWB](https://img.shields.io/badge/Lean_Six_Sigma-White_Belt-285888?style=for-the-badge)
+
+| Credential | Issuer | Details |
+| --- | --- | --- |
+| Computer Systems Servicing NC II | TESDA | Valid Oct 10, 2024 through Oct 9, 2029 |
+| Google AI Professional Certificate | Google via Coursera | [View certificate](https://www.coursera.org/account/accomplishments/professional-cert/ARZHZIMJQ2K0) |
+| AI for App Building | Google via Coursera | [View course certificate](https://www.coursera.org/account/accomplishments/verify/Z3H1HW1PPDWO) |
+| Claude Code 101 | Anthropic | Certificate of completion |
+| AI Fluency: Frameworks and Foundations | Anthropic | Certificate of completion |
+| Certified Lean Six Sigma White Belt (CLSSWB) | Innovation Philippines Training and Consultancy (INNOVPH) | Issued Sep 13, 2026 · ID `INNOVPH-CLSSWB-2026-000357-202609130002` |
+
+[Credentials on my portfolio](https://craige-portfolio.vercel.app/#certifications)
+
 ## 📖 Project Pokédex
 
 | Project | What it does | Stack |
