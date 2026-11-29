@@ -8,7 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/craig-eminem-lamsen-95a71a271/)
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/craig.lamsen.9/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-F2C94C?style=for-the-badge&logo=github&logoColor=242424)](https://github.com/Craysenpi/craigeminemlamsen.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F2C94C?style=for-the-badge&logo=github&logoColor=242424)](https://craige-portfolio.vercel.app/)
 
 ## 🎒 Trainer Bag · Tech Stack
 
@@ -27,7 +27,7 @@
 | --- | --- | --- |
 | [Kamaynikasyon](https://github.com/Cray11/Kamaynikasyon-Filipino-Sign-Language-Learning-Application) | An Android app for learning Filipino Sign Language. | Kotlin |
 | [TCG Store](https://github.com/Cray11/tcg-store) | A full-stack storefront for trading cards. | Django · React |
-| [Personal Portfolio](https://github.com/Craysenpi/craigeminemlamsen.github.io) | My personal portfolio repository. | Web |
+| [Personal Portfolio](https://craige-portfolio.vercel.app/) | My portfolio website and project showcase. | Web |
 
 Kamaynikasyon and TCG Store are hosted on Cray11.
 
