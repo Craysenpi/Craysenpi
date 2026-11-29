@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" width="64" alt="Animated Charizard" />
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/260.gif" width="64" alt="Animated Swampert" />
   <h1>A wild developer appeared!</h1>
   <p>Hi, I’m <strong>Craig Lamsen</strong>. I build Android apps, Windows desktop tools, and full-stack web projects. My projects range from a Filipino Sign Language learning app to a Pomodoro timer and a trading-card storefront.</p>
 </div>
@@ -31,10 +31,10 @@
 
 Kamaynikasyon and TCG Store are hosted on Cray11.
 
-## 🔥 Trainer Card & GitHub Stats
+## 🌊 Trainer Card & GitHub Stats
 
 <div align="center">
-  <img src="https://profile-card-ten-green.vercel.app/api/card?username=Craysenpi&amp;type=fire" width="460" alt="Craysenpi's live Fire-type trainer card" />
+  <img src="https://profile-card-ten-green.vercel.app/api/card?username=Craysenpi&amp;type=water" width="460" alt="Craysenpi's live Water-type trainer card" />
 </div>
 
 <div align="center">
