@@ -28,6 +28,15 @@
 ![AI Training](https://img.shields.io/badge/AI_Training-Anthropic-267C80?style=for-the-badge)
 ![CLSSWB](https://img.shields.io/badge/Lean_Six_Sigma-White_Belt-285888?style=for-the-badge)
 
+### Credly badges
+
+<a href="https://www.credly.com/badges/f37b6d9b-faa9-44e2-ba01-6b6a97684799"><img src="https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/linkedin_thumb_blob" width="110" alt="Google AI Fundamentals, issued by Coursera" /></a>
+<a href="https://www.credly.com/badges/38e4312b-85e3-4a2c-a47d-4d9e0957485c"><img src="https://images.credly.com/images/cafee69a-0443-4054-9916-e6644dd75961/linkedin_thumb_blob" width="110" alt="Prompt Like an Engineer, issued by Cisco" /></a>
+
+[Google AI Fundamentals (Coursera)](https://www.credly.com/badges/f37b6d9b-faa9-44e2-ba01-6b6a97684799) · [Prompt Like an Engineer (Cisco)](https://www.credly.com/badges/38e4312b-85e3-4a2c-a47d-4d9e0957485c)
+
+### Certifications and training
+
 | Credential | Issuer | Details |
 | --- | --- | --- |
 | Computer Systems Servicing NC II | TESDA | Valid Oct 10, 2024 through Oct 9, 2029 |
@@ -35,6 +44,8 @@
 | AI for App Building | Google via Coursera | [View course certificate](https://www.coursera.org/account/accomplishments/verify/Z3H1HW1PPDWO) |
 | Claude Code 101 | Anthropic | Certificate of completion |
 | AI Fluency: Frameworks and Foundations | Anthropic | Certificate of completion |
+| Google Workspace Essentials: Tools for Communication and Team Coordination (Module 1) | DICT · ICT Literacy and Competency Development Bureau | Certificate of attendance · Aug 1, 2026 · 3 hours |
+| Ethical Hacking | DICT · ICT Literacy and Competency Development Bureau | Certificate of participation · Oct 3, 2026 · 20 hours |
 | Certified Lean Six Sigma White Belt (CLSSWB) | Innovation Philippines Training and Consultancy (INNOVPH) | Issued Sep 13, 2026 · ID `INNOVPH-CLSSWB-2026-000357-202609130002` |
 
 [Credentials on my portfolio](https://craige-portfolio.vercel.app/#certifications)
