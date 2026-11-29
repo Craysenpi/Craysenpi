@@ -1,9 +1,25 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="64" alt="Animated Pikachu" />
   <h1>A wild developer appeared!</h1>
-  <p><strong>Craig Lamsen</strong> · C# desktop apps, Android projects, and web development</p>
-  <img src="https://profile-card-ten-green.vercel.app/api/card?username=Craysenpi&amp;type=electric" width="460" alt="Craysenpi's live Electric-type GitHub trainer card" />
+  <p>Hi, I’m <strong>Craig Lamsen</strong>. I build Android apps, Windows desktop tools, and full-stack web projects. My projects range from a Filipino Sign Language learning app to a Pomodoro timer and a trading-card storefront.</p>
 </div>
+
+## 📡 PokéGear · Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/craig-eminem-lamsen-95a71a271/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/craig.lamsen.9/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-F2C94C?style=for-the-badge&logo=github&logoColor=242424)](https://github.com/Craysenpi/craigeminemlamsen.github.io)
+
+## 🎒 Trainer Bag · Tech Stack
+
+![C#, Kotlin, Python, TypeScript, JavaScript, .NET, Django, React, HTML, CSS, Git, Visual Studio, and Android Studio](https://skillicons.dev/icons?i=cs,kotlin,py,ts,js,dotnet,django,react,html,css,git,visualstudio,androidstudio&perline=7)
+
+| Area | Technologies |
+| --- | --- |
+| Desktop | C# · .NET · WPF · WinForms |
+| Mobile | Kotlin · Android Studio |
+| Web | Python · Django · React · TypeScript · JavaScript · HTML · CSS |
+| Tools | Git · Visual Studio |
 
 ## 📖 Project Pokédex
 
@@ -15,14 +31,19 @@
 
 Kamaynikasyon and TCG Store are hosted on Cray11.
 
-## 🎒 Trainer Bag
-
-- **Desktop** · C# · WPF · WinForms
-- **Mobile** · Kotlin · Android
-- **Web** · Python · Django · React · TypeScript
-
-## ⚡ Activity
+## ⚡ Trainer Card & GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Craysenpi&amp;theme=gruvbox" width="460" alt="Craysenpi's live GitHub contribution streak" />
+  <img src="https://profile-card-ten-green.vercel.app/api/card?username=Craysenpi&amp;type=electric" width="460" alt="Craysenpi's live Electric-type trainer card" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Craysenpi&amp;show_icons=true&amp;theme=gruvbox" width="400" alt="Craysenpi's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Craysenpi&amp;layout=compact&amp;theme=gruvbox" width="300" alt="Craysenpi's most-used languages in public repositories" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Craysenpi&amp;theme=gruvbox" width="460" alt="Craysenpi's GitHub contribution streak" />
+</div>
+
+<sub>The language card reflects public repositories on Craysenpi.</sub>
